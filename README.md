@@ -7,6 +7,6 @@
 
 > **WebPulse AI** es una plataforma de análisis técnico de sitios web en tiempo real. Utiliza modelos de lenguaje (LLM) avanzados para evaluar instantáneamente la accesibilidad (WCAG), optimización SEO y la estructura HTML de cualquier sitio e-commerce o landing page.
 
-[🌐 Probar Demo en Vivo](https://tu-proyecto.vercel.app) · [🐛 Reportar Bug](https://github.com/tu-usuario/tu-repo/issues)
+[🌐 Probar Demo en Vivo](https://web-pulse-ai.vercel.app/) · [🐛 Reportar Bug](https://github.com/EMARB05/web-pulse-ai/issues/new)
 
 ---
